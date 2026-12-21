@@ -1,0 +1,4 @@
+pair_id,patient_id,split,label,white_path,fluorescence_path
+example_001,example_patient_001,train,sound_surface,example/white_001.png,example/fluorescence_001.png
+example_002,example_patient_002,val,shallow_caries,example/white_002.png,example/fluorescence_002.png
+example_003,example_patient_003,test,deposits,example/white_003.png,example/fluorescence_003.png

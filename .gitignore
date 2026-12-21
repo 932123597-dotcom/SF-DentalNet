@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.npz
+study_manifest.csv
